@@ -1,0 +1,45 @@
+[
+  {
+    "version": "model_20261228_0923",
+    "meta_file": "model_20261228_0923_meta.json",
+    "promoted_at": "2026-12-28T09:23:12.686449+00:00"
+  },
+  {
+    "version": "model_20261228_0824_35",
+    "meta_file": "model_20261228_0824_35_meta.json"
+  },
+  {
+    "version": "model_20261228_0949",
+    "meta_file": "model_20261228_0949_meta.json",
+    "promoted_at": "2026-12-28T09:49:19.961073+00:00"
+  },
+  {
+    "version": "model_v3",
+    "meta_file": "model_v3_meta.json"
+  },
+  {
+    "version": "model_20261228_0949",
+    "meta_file": "model_20261228_0949_meta.json"
+  },
+  {
+    "version": "model_20261229_0544",
+    "meta_file": "model_20261229_0544_meta.json",
+    "promoted_at": "2026-12-29T05:44:39.678327+00:00"
+  },
+  {
+    "version": "model_v3",
+    "meta_file": "model_v3_meta.json"
+  },
+  {
+    "version": "model_20261229_0544",
+    "meta_file": "model_20261229_0544_meta.json"
+  },
+  {
+    "version": "model_v3",
+    "meta_file": "model_v3_meta.json"
+  },
+  {
+    "version": "model_20261228_0949",
+    "meta_file": "model_20261228_0949_meta.json"
+  }
+]

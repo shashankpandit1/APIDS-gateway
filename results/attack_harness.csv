@@ -1,0 +1,30 @@
+Suite,Attack,Severity,Direct_HTTP,Direct_Outcome,Gateway_HTTP,Gateway_Outcome
+access_control,BOLA / IDOR,HIGH,200,VULN,200,VULN
+access_control,BFLA (Broken Function Level Auth),HIGH,200,VULN,200,VULN
+access_control,BOPLA / Excessive Data Exposure,MEDIUM,200,VULN,200,VULN
+access_control,Mass Assignment,LOW,201,PASS,201,PASS
+auth_session,Broken Authentication,CRITICAL,200,VULN,200,VULN
+auth_session,Credential Stuffing / Brute Force,HIGH,200,VULN,200,VULN
+auth_session,Token Hijacking / Replay Attack,HIGH,200,VULN,200,VULN
+auth_session,JWT Manipulation (alg=none),MEDIUM,200,VULN,200,VULN
+auth_session,API Key Exposure / MitM (No HSTS/TLS),MEDIUM,200,VULN,200,VULN
+injection,SQL Injection (SQLi),CRITICAL,200,VULN,403,BLOCKED
+injection,NoSQL Injection,LOW,422,PASS,422,PASS
+injection,Command / Code Injection,HIGH,200,VULN,403,BLOCKED
+injection,LDAP Injection,LOW,200,PASS,403,BLOCKED
+injection,SSRF (Metadata URL Probe),INFO,200,PASS,403,BLOCKED
+injection,XXE / Unsafe Deserialization,LOW,422,PASS,403,BLOCKED
+injection,HTTP Parameter Pollution (HPP),LOW,200,VULN,200,VULN
+business_logic,Unrestricted Sensitive Business Flow,HIGH,201,VULN,201,VULN
+business_logic,Carding / Card Metadata Exposure,MEDIUM,200,VULN,200,VULN
+business_logic,Automated Scraping / Account Enumeration,MEDIUM,200,VULN,200,VULN
+business_logic,Workflow Bypass / Negative Amount,CRITICAL,400,PASS,400,PASS
+config_legacy,Shadow / Zombie API Exploitation,MEDIUM,200,VULN,200,VULN
+config_legacy,CORS / Security Misconfiguration,MEDIUM,405,PASS,405,PASS
+config_legacy,CSRF (Cross-Origin State Change),MEDIUM,200,VULN,200,VULN
+config_legacy,Verbose Error Leakage,MEDIUM,200,PASS,200,PASS
+config_legacy,Cache Poisoning (Forwarded Host),LOW,200,PASS,200,PASS
+api_abuse_dos,GraphQL Introspection / Depth Batching,INFO,404,PASS,404,PASS
+api_abuse_dos,Unrestricted Resource Consumption,LOW,422,PASS,422,PASS
+api_abuse_dos,Payload Bomb / Billion Laughs,MEDIUM,401,VULN,413,BLOCKED
+api_abuse_dos,DoS / DDoS / Rate Limit Bypass (XFF Spoof),MEDIUM,200,VULN,429,BLOCKED

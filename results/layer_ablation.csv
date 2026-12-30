@@ -1,0 +1,4 @@
+Layer,Precision,Recall,F1_Score,False_Positive_Rate,SQLi_Recall,XSS_Recall,CMDi_Recall,Traversal_Recall,Encoded_Bypass_Catch_Rate
+rules_only,1.0000,1.0000,1.0000,0.0000,1.0000,1.0000,1.0000,1.0000,1.0000
+ml_only,0.9756,1.0000,0.9877,0.0250,1.0000,1.0000,1.0000,1.0000,1.0000
+rules_or_ml,0.9756,1.0000,0.9877,0.0250,1.0000,1.0000,1.0000,1.0000,1.0000

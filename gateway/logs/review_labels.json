@@ -1,0 +1,79 @@
+{
+  "h430f7e5d6814280": {
+    "label": "normal",
+    "note": "",
+    "reviewed_at": "2026-12-28T09:04:53.194181+00:00",
+    "method": "POST",
+    "path": "/api/login",
+    "query": "",
+    "decision": "ALLOW",
+    "layer": "ML_MONITOR",
+    "rule_or_score": 0.914999
+  },
+  "ca60746609714947": {
+    "label": "attack",
+    "note": "",
+    "reviewed_at": "2026-12-28T09:22:49.881465+00:00",
+    "method": "GET",
+    "path": "/api/accounts",
+    "query": "limit=5",
+    "decision": "ALLOW",
+    "layer": "ML_MONITOR",
+    "rule_or_score": 0.0
+  },
+  "1fb15820b6a5445c": {
+    "label": "attack",
+    "note": "",
+    "reviewed_at": "2026-12-28T09:22:54.541495+00:00",
+    "method": "GET",
+    "path": "/api/accounts",
+    "query": "limit=5",
+    "decision": "ALLOW",
+    "layer": "ML_MONITOR",
+    "rule_or_score": 0.0
+  },
+  "7c7e60aac1f6476f": {
+    "label": "attack",
+    "note": "",
+    "reviewed_at": "2026-12-28T09:49:43.446108+00:00",
+    "method": "GET",
+    "path": "/api/accounts",
+    "query": "limit=5",
+    "decision": "ALLOW",
+    "layer": "ML_MONITOR",
+    "rule_or_score": 0.0
+  },
+  "10e73d12b8784bea": {
+    "label": "attack",
+    "note": "",
+    "reviewed_at": "2026-12-28T10:59:05.489382+00:00",
+    "method": "GET",
+    "path": "/api/accounts",
+    "query": "limit=5",
+    "decision": "ALLOW",
+    "layer": "ML_MONITOR",
+    "rule_or_score": 0.095
+  },
+  "f7a80cf84db14dc1": {
+    "label": "normal",
+    "note": "",
+    "reviewed_at": "2026-12-29T05:40:56.097818+00:00",
+    "method": "POST",
+    "path": "/api/login",
+    "query": "",
+    "decision": "BLOCK",
+    "layer": "NIDS_RATE_LIMIT",
+    "rule_or_score": "SIZE_BODY_LIMIT"
+  },
+  "19e080ba5e7c47b8": {
+    "label": "attack",
+    "note": "",
+    "reviewed_at": "2026-12-30T06:29:12.541837+00:00",
+    "method": "GET",
+    "path": "/api/accounts",
+    "query": "limit=5",
+    "decision": "ALLOW",
+    "layer": "ML_MONITOR",
+    "rule_or_score": 0.0
+  }
+}

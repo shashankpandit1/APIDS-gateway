@@ -1,0 +1,10 @@
+Model,Mode,Legit_N,SQLi_N,Legit_FPR,SQLi_Recall
+model_v3,rules_only,20730,9163,0.0002,0.4291
+model_v3,ml_only,20730,9163,0.6686,0.9968
+model_v3,rules_or_ml,20730,9163,0.6686,0.9969
+baseline_v2,rules_only,20730,9163,0.0002,0.4291
+baseline_v2,ml_only,20730,9163,0.6265,0.9967
+baseline_v2,rules_or_ml,20730,9163,0.6265,0.9975
+baseline_real_v1,rules_only,20730,9163,0.0002,0.4291
+baseline_real_v1,ml_only,20730,9163,0.0043,0.9935
+baseline_real_v1,rules_or_ml,20730,9163,0.0045,0.9940

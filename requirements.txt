@@ -1,0 +1,9 @@
+# Runtime (gateway + mock backend). Pins = versions from the tested .venv (Python 3.13).
+fastapi==0.165.1
+uvicorn==0.55.0
+httpx==0.29.0
+onnxruntime==1.32.0
+numpy==2.5.5
+redis==8.2.0
+# gunicorn is POSIX-only (needs fcntl); on Windows run: uvicorn gateway:app --workers N
+gunicorn>=23.0.0; sys_platform != "win32"

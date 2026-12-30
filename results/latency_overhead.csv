@@ -1,0 +1,4 @@
+Target,min_ms,p50_ms,p95_ms,p99_ms,mean_ms
+Direct Backend (8001),1.182,1.427,2.182,2.509,1.531
+Full 4-Layer AI Gateway (8000),6.434,7.932,10.409,10.791,8.086
+Added Gateway Overhead,5.252,6.504,8.227,8.282,6.555

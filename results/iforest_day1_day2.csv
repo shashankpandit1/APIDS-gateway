@@ -1,0 +1,7 @@
+Dataset,Count,RF_Flagged,IForest_Flagged,Either_Flagged
+Day 2 normal (FPR),1500,0.3613,0.2833,0.3700
+Oversized base64 value,50,1.0000,1.0000,1.0000
+3000-char parameter,50,0.4800,1.0000,1.0000
+Deeply nested JSON,50,1.0000,1.0000,1.0000
+100 query parameters,50,0.0000,0.0000,0.0000
+High-entropy path token,50,0.0000,0.0000,0.0000

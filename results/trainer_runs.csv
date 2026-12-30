@@ -1,0 +1,21 @@
+timestamp,candidate_version,active_version,decision,reason,cand_fpr,active_fpr,cand_recall,active_recall,n_normal,n_attack
+2026-12-07T05:21:45.065954+00:00,model_20261207_0521,model_v3,REJECTED,"Regression gate failed: cand_fpr=0.0000 (active=0.0625), cand_recall=0.9750 (active=1.0000)",0.0000,0.0625,0.9750,1.0000,200,220
+2026-12-28T07:01:08.430392+00:00,none,model_v3,ABORTED,Insufficient data (normal=12 < 200 or attack=248 < 100); keeping active model model_v3,,,,,12,248
+2026-12-28T07:01:42.525819+00:00,none,model_v3,ABORTED,Insufficient data (normal=12 < 200 or attack=248 < 100); keeping active model model_v3,,,,,12,248
+2026-12-28T07:03:44.715703+00:00,model_20261228_0703,model_v3,REJECTED,"Regression gate failed: cand_fpr=0.3125 (active=0.0625), cand_recall=0.9250 (active=1.0000)",0.3125,0.0625,0.9250,1.0000,12,248
+2026-12-28T07:29:03.259819+00:00,model_20261228_0728,model_v3,REJECTED,"Regression gate failed: cand_fpr=0.3125 (active=0.0625), cand_recall=0.9250 (active=1.0000)",0.3125,0.0625,0.9250,1.0000,39,251
+2026-12-28T07:42:29.777303+00:00,model_20261228_0742,model_v3,REJECTED,"Regression gate failed: cand_fpr=0.3125 (active=0.0625), cand_recall=0.9250 (active=1.0000)",0.3125,0.0625,0.9250,1.0000,39,251
+2026-12-28T08:13:11.752724+00:00,model_20261228_0813,model_v3,REJECTED,"Regression gate failed: cand_fpr=0.3125 (active=0.0625), cand_recall=0.9250 (active=1.0000)",0.3125,0.0625,0.9250,1.0000,71,254
+2026-12-28T08:14:59.248320+00:00,model_20261228_0814,model_v3,REJECTED,"Regression gate failed: cand_fpr=0.4000 (active=0.3500), cand_recall=0.9405 (active=0.9524)",0.4000,0.3500,0.9405,0.9524,71,194
+2026-12-28T08:21:54.139021+00:00,model_20261228_0821,model_v3,REJECTED,"Regression gate failed: cand_fpr=0.3583 (active=0.3500), cand_recall=0.8929 (active=0.9524)",0.3583,0.3500,0.8929,0.9524,98,413
+2026-12-28T08:22:01.587060+00:00,model_20261228_0821,model_v3,REJECTED,"Regression gate failed: cand_fpr=0.0667 (active=0.3500), cand_recall=0.9048 (active=0.9524)",0.0667,0.3500,0.9048,0.9524,152,413
+2026-12-28T08:24:31.364345+00:00,model_20261228_0824,model_v3,PROMOTED,Passed gold regression gate,0.3583,0.3500,1.0000,1.0000,98,413
+2026-12-28T08:24:39.101259+00:00,model_20261228_0824_35,model_20261228_0824,PROMOTED,Passed gold regression gate,0.0667,0.3583,1.0000,1.0000,152,413
+2026-12-28T09:05:11.461516+00:00,model_20261228_0905,model_20261228_0824_35,PROMOTED,Passed gold regression gate,0.0667,0.0667,1.0000,1.0000,245,413
+2026-12-28T09:17:57.643992+00:00,model_20261228_0917,model_20261228_0905,PROMOTED,Passed gold regression gate,0.0667,0.0667,1.0000,1.0000,246,413
+2026-12-28T09:22:16.930635+00:00,model_20261228_0922,model_20261228_0824_35,PROMOTED,Passed gold regression gate,0.0667,0.0667,1.0000,1.0000,247,413
+2026-12-28T09:23:12.691483+00:00,model_20261228_0923,model_20261228_0922,PROMOTED,Passed gold regression gate,0.0667,0.0667,1.0000,1.0000,246,414
+2026-12-28T09:49:19.966679+00:00,model_20261228_0949,model_20261228_0824_35,PROMOTED,Passed gold regression gate,0.0667,0.0667,1.0000,1.0000,251,413
+2026-12-29T05:43:26.209105+00:00,model_20261229_0543,model_20261228_0949,REJECTED,"Regression gate failed: pipeline FPR worse (0.0917 vs 0.0667) | cand_fpr=0.0917 (active=0.0667), cand_recall=1.0000 (active=1.0000), cand_ml_recall=0.9167 (active=0.9048)",0.0917,0.0667,1.0000,1.0000,252,414
+2026-12-29T05:44:39.685886+00:00,model_20261229_0544,model_20261228_0949,PROMOTED,Passed gold regression gate,0.0667,0.0667,1.0000,1.0000,253,414
+2026-12-30T06:29:38.545424+00:00,model_20261230_0629,model_20261228_0949,REJECTED,"Regression gate failed: pipeline FPR worse (0.4500 vs 0.0667) | cand_fpr=0.4500 (active=0.0667), cand_recall=1.0000 (active=1.0000), cand_ml_recall=0.9643 (active=0.9048)",0.4500,0.0667,1.0000,1.0000,24,386

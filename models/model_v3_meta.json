@@ -1,0 +1,56 @@
+{
+  "version": "model_v3",
+  "trained_at": "2026-12-04T07:18:36.014350+00:00",
+  "feature_names": [
+    "method_code",
+    "path_len",
+    "path_depth",
+    "query_len",
+    "n_query_params",
+    "body_len",
+    "n_body_params",
+    "max_param_len",
+    "payload_len",
+    "entropy",
+    "special_ratio",
+    "digit_ratio",
+    "upper_ratio",
+    "pct_encoded",
+    "n_quotes",
+    "n_angle",
+    "n_shell_meta",
+    "n_traversal",
+    "n_sql_kw",
+    "n_sql_comment",
+    "n_xss_tokens"
+  ],
+  "iforest": {
+    "file": "baseline_v2_iforest.onnx",
+    "threshold": 0.15381385385990143,
+    "enabled": false,
+    "note": "disabled in self-learned REST profile",
+    "rule": "block when -onnx['scores'] > threshold"
+  },
+  "random_forest": {
+    "file": "model_v3_rf.onnx",
+    "threshold": 0.5,
+    "enabled": true,
+    "rule": "block when onnx['probabilities'][:, 1] >= threshold"
+  },
+  "metrics": {
+    "counts": {
+      "audit_allow": 149,
+      "audit_block": 4,
+      "seed_attack": 218
+    },
+    "val_fpr": 0.0,
+    "val_recall": 1.0,
+    "val_auc": 1.0,
+    "onnx_max_diff": 1.7881393432617188e-07,
+    "val_normal_p99": 0.31999996304512024
+  },
+  "versions": {
+    "scikit_learn": "1.9.1",
+    "onnxruntime": "1.32.0"
+  }
+}
